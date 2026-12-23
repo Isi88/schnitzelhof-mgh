@@ -153,8 +153,8 @@ p{margin:0 0 .6em}
 .extras-t{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:.5rem 0 -.3rem;color:var(--accent-text)}
 .notes{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}
 .notes li{background:var(--surface2);border-radius:999px;padding:.4rem .9rem;font-size:.88rem;color:var(--muted)}
-.drinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:var(--gap);align-items:start}
-.dgroup{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.drinks{column-width:420px;column-gap:var(--gap)}
+.dgroup{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;break-inside:avoid;margin-bottom:var(--gap)}
 .dgroup summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;font:400 1.35rem var(--display);text-transform:uppercase;color:var(--accent-text);min-height:56px}
 .dgroup summary::-webkit-details-marker{display:none}
 .dgroup summary::after{content:"+";font:700 1.4rem var(--body);color:var(--muted);transition:transform .25s}
@@ -219,6 +219,9 @@ form input:focus,form select:focus,form textarea:focus{outline:none;border-color
 
 /* Dock (mobil) */
 .dock{display:none}
+.totop{position:fixed;right:16px;bottom:16px;z-index:55;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .25s,transform .25s}
+.totop.show{opacity:1;transform:translateY(0);pointer-events:auto}
+@media (max-width:640px){.totop{bottom:calc(76px + env(safe-area-inset-bottom))}}
 @media (max-width:760px){
   .dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px;
     background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}

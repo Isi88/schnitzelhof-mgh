@@ -10,7 +10,7 @@
   const LD_DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   const TAGS = { klassisch: 'Klassisch', kaese: 'Mit Käse', herzhaft: 'Herzhaft', fruchtig: 'Fruchtig', burger: 'Burger' };
 
-  const state = { site: null, menu: null, drinks: null, tab: 'schnitzel', filter: 'alle', q: '' };
+  const state = { site: null, menu: null, drinks: null, tab: 'schnitzel', drinkTab: 0, filter: 'alle', q: '' };
 
   async function getJSON(url) {
     const r = await fetch(url, { cache: 'no-cache' });
@@ -206,14 +206,22 @@
     renderKarte();
   }
 
+  function selectDrinkTab(i) {
+    state.drinkTab = i;
+    renderKarte();
+  }
+
   function renderKarte() {
     const box = $('#karte');
     box.setAttribute('role', 'tabpanel');
     box.setAttribute('aria-labelledby', 'tab-' + state.tab);
     if (state.q.length >= 2) return renderSearch(box);
     if (state.tab === 'getraenke') {
-      const wide = matchMedia('(min-width: 900px)').matches;
-      box.innerHTML = `<div class="cat-head"><h3>${esc(state.drinks.titel || 'Getränke')}</h3></div><div class="drinks">${state.drinks.gruppen.map((g, i) => dgroup(g, wide || i === 0)).join('')}</div>`;
+      const um = state.drinks.untermenues;
+      const sub = `<div class="filters" role="group" aria-label="Getränkearten">${um.map((u, i) => `<button class="fchip" type="button" data-i="${i}" aria-pressed="${i === state.drinkTab}">${esc(u.titel)}</button>`).join('')}</div>`;
+      const active = um[state.drinkTab] || um[0];
+      box.innerHTML = `<div class="cat-head"><h3>${esc(state.drinks.titel || 'Getränke')}</h3></div>${sub}<div class="drinks">${active.gruppen.map((g, i) => dgroup(g, i === 0)).join('')}</div>`;
+      $$('.fchip', box).forEach((b) => b.addEventListener('click', () => selectDrinkTab(+b.dataset.i)));
       return;
     }
     const tab = state.menu.tabs.find((t) => t.id === state.tab);
@@ -243,10 +251,10 @@
       const hits = k.gerichte.filter((g) => has(g.name, g.text, g.kicker, (g.tags || []).map((x) => TAGS[x] || x).join(' '), (g.extras || []).map((x) => x.text).join(' ')));
       if (hits.length) { n += hits.length; html += `<h3 class="result-h">${esc(t.titel)} · ${esc(k.titel)}</h3><div class="dishes">${hits.map(dishCard).join('')}</div>`; }
     }));
-    state.drinks.gruppen.forEach((g) => {
-      const zeilen = g.zeilen.filter((z) => has(z.name, z.text, g.titel));
-      if (zeilen.length) { n += zeilen.length; html += `<h3 class="result-h">Getränke · ${esc(g.titel)}</h3><div class="drinks">${dgroup({ titel: g.titel, zeilen }, true)}</div>`; }
-    });
+    state.drinks.untermenues.forEach((u) => u.gruppen.forEach((g) => {
+      const zeilen = g.zeilen.filter((z) => has(z.name, z.text, g.titel, u.titel));
+      if (zeilen.length) { n += zeilen.length; html += `<h3 class="result-h">Getränke · ${esc(u.titel)} · ${esc(g.titel)}</h3><div class="drinks">${dgroup({ titel: g.titel, zeilen }, true)}</div>`; }
+    }));
     box.innerHTML = n ? html : `<p class="empty">Nichts gefunden für „${esc(state.q)}“. Versuch es mit einem anderen Begriff.</p>`;
   }
 
@@ -347,9 +355,19 @@
     });
   }
 
+  /* ---------- Nach oben ---------- */
+  function initToTop() {
+    const btn = $('#toTop');
+    if (!btn) return;
+    const onScroll = () => btn.classList.toggle('show', window.scrollY > 600);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }));
+  }
+
   /* ---------- Start ---------- */
   async function start() {
-    initTheme(); initReveal(); initGallery();
+    initTheme(); initReveal(); initGallery(); initToTop();
     $('#jahr').textContent = new Date().getFullYear();
     try {
       [state.site, state.menu, state.drinks] = await Promise.all([getJSON('data/site.json'), getJSON('data/speisekarte.json'), getJSON('data/getraenke.json')]);
