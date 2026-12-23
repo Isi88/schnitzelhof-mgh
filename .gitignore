@@ -1,0 +1,10 @@
+# Zugangsdaten und Laufzeitzustand der Redaktion – nie veröffentlichen
+admin/config.php
+admin/_state.php
+
+# Sicherungen der Redaktion (werden vom Programm selbst angelegt)
+data/_backup/
+
+# Betriebssystem- und Editor-Dateien
+Thumbs.db
+.DS_Store

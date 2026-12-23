@@ -1,0 +1,86 @@
+{
+  "titel": "Durst geht gar nicht!",
+  "gruppen": [
+    {
+      "titel": "Alkoholfreies",
+      "zeilen": [
+        { "name": "Teinacher Gourmet", "text": "Still, Medium, Klassik", "preise": [["0,75 l", "4,60"]] },
+        { "name": "Tafelwasser", "preise": [["0,3 l", "2,30"], ["0,5 l", "3,10"]] },
+        { "name": "Cola, Zitronen- oder Orangenlimonade, Cola-Mix", "preise": [["0,3 l", "3,10"], ["0,5 l", "4,10"]] },
+        { "name": "Afri Cola", "text": "ohne Zucker", "preise": [["0,33 l", "3,50"]] },
+        { "name": "Johannisbeernektarschorle", "preise": [["0,3 l", "3,30"], ["0,5 l", "3,90"]] },
+        { "name": "O-Saftschorle", "preise": [["0,3 l", "2,60"], ["0,5 l", "3,40"]] },
+        { "name": "Apfelsaftschorle", "preise": [["0,3 l", "2,60"], ["0,5 l", "3,40"]] },
+        { "name": "KiBa, Saft oder Nektar pur", "preise": [["0,3 l", "3,60"], ["0,5 l", "4,80"]] },
+        { "name": "Bitterlemon", "preise": [["0,2 l", "3,10"]] },
+        { "name": "Teinacher Genusslimonade", "text": "versch. Sorten: Johannisbeer-Holunder, Mango-Maracuja, Orange, Zitrone, Rhabarber-Mirabelle, Limette-Minze", "preise": [["0,33 l", "3,50"]] }
+      ]
+    },
+    {
+      "titel": "Homemade",
+      "zeilen": [
+        { "name": "Eistee", "text": "versch. Sorten: Zitrone, Kirsch, Ananas, Mango, Pfirsich, Mojito, Heidelbeer", "preise": [["0,5 l", "5,10"]] },
+        { "name": "Limonaden", "text": "versch. Sorten: Himbeer, Blaubeer, Spicy Ginger, Lavendel", "preise": [["0,5 l", "5,10"]] }
+      ]
+    },
+    {
+      "titel": "Herbsthäuser Bierspezialitäten",
+      "zeilen": [
+        { "name": "Vom Fass", "text": "Hefeweizen, Helles, Pils, Märzen, Colaweizen, Bananenweizen, Hefe-Radler, Diesel, Radler", "preise": [["0,3 l", "3,40"], ["0,5 l", "4,40"]] },
+        { "name": "Aus der Flasche", "text": "Altfränkisch, Kristallweizen, Dunkles Weizen, Hefeweizen alkoholfrei", "preise": [["0,5 l", "4,40"]] },
+        { "name": "1581 / Pils alkoholfrei", "preise": [["0,3 l", "3,40"]] }
+      ]
+    },
+    {
+      "titel": "Markelsheimer Weine",
+      "zeilen": [
+        { "name": "Schiller (halbtrocken)", "text": "Rosé", "preise": [["0,1 l", "2,40"], ["0,25 l", "4,30"], ["1 l", "15,30"]] },
+        { "name": "Riesling (halbtrocken)", "text": "Weiß", "preise": [["0,1 l", "2,70"], ["0,25 l", "4,60"], ["1 l", "16,50"]] },
+        { "name": "Silvaner (trocken)", "text": "Weiß", "preise": [["0,1 l", "2,90"], ["0,25 l", "4,70"], ["1 l", "17,40"]] },
+        { "name": "Schwarzriesling (halbtrocken o. trocken)", "text": "Rot", "preise": [["0,1 l", "2,90"], ["0,25 l", "4,80"], ["1 l", "17,40"]] }
+      ]
+    },
+    {
+      "titel": "Cocktails",
+      "zeilen": [
+        { "name": "Long Island Ice Tea", "text": "Rum, Gin, Wodka, Tequila, Triple Sec, Lime Juice, O-Saft, Zitronensaft, Cola", "preise": [["", "9,90"]] },
+        { "name": "Killer Cool Aid", "text": "Wodka, Pfirsichlikör, Amaretto, Lime Juice, Johannisbeernektar", "preise": [["", "9,90"]] },
+        { "name": "Pina Colada / Banana Colada", "text": "Rum, Kokossirup, Sahne, Ananassaft / Bananensaft", "preise": [["", "8,90"]] },
+        { "name": "Sex on the Beach", "text": "Wodka, Pfirsichlikör, Ananassaft, Kirschsaft", "preise": [["", "8,90"]] },
+        { "name": "Caipirinha", "text": "Cachaca, Limette, Lime Juice, Rohrzucker", "preise": [["", "7,90"]] },
+        { "name": "Mojito / Strawberry Mojito", "text": "Rum, Minze, Limette, Zuckersirup, Soda / Erdbeerlimes", "preise": [["", "7,90"]] },
+        { "name": "Cuba Libre", "text": "Rum, Limette, Cola", "preise": [["", "7,90"]] },
+        { "name": "Lillet / Amore / Hugo / Aperol", "preise": [["", "6,90"]] }
+      ]
+    },
+    {
+      "titel": "Alkoholfreie Cocktails",
+      "zeilen": [
+        { "name": "Virgin Caipirinha", "text": "Limette, Lime Juice, Rohrzucker, Zitronenlimonade", "preise": [["", "6,90"]] },
+        { "name": "San Franzisco", "text": "Maracujasirup, Grapefruit-, Ananas- und Orangensaft", "preise": [["", "6,90"]] },
+        { "name": "Coconut Kiss", "text": "Kokossirup, Sahne, Grenadine, Ananas- und Orangensaft", "preise": [["", "6,90"]] }
+      ]
+    },
+    {
+      "titel": "Heißgetränke",
+      "zeilen": [
+        { "name": "Tasse Kaffee", "preise": [["", "2,30"]] },
+        { "name": "Cappuccino / Heiße Schokolade", "preise": [["", "2,80"]] },
+        { "name": "Latte Macchiato / Milchkaffee", "preise": [["", "3,00"]] },
+        { "name": "Espresso / Tee", "text": "versch. Sorten", "preise": [["", "2,20"]] },
+        { "name": "Espresso Doppio", "preise": [["", "3,50"]] }
+      ]
+    },
+    {
+      "titel": "Spirituosen",
+      "zeilen": [
+        { "name": "Obstler", "preise": [["", "2,20"]] },
+        { "name": "Williams Christ Birne", "preise": [["", "2,30"]] },
+        { "name": "Kirschlikör", "preise": [["", "2,50"]] },
+        { "name": "Jägermeister / Grappa", "preise": [["", "3,00"]] },
+        { "name": "Ramazzotti", "preise": [["2 cl", "3,00"], ["4 cl", "4,60"]] },
+        { "name": "Fein-Brennerei Prinz", "text": "versch. Sorten: Alte Haselnuss, Alte Waldhimbeere, Alte Marille, Alte Williamsbirne, Alter Bodenseeapfel", "preise": [["2 cl", "4,30"]] }
+      ]
+    }
+  ]
+}

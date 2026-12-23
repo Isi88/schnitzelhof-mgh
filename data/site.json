@@ -1,0 +1,51 @@
+{
+  "name": "Schnitzelhof Bad Mergentheim",
+  "claim": "Schnitzel geht immer!",
+  "untertitel": "Frisch paniert, mit Panierbröseln aus eigenen Backwaren. Drinnen, im Nebenzimmer oder im Biergarten.",
+  "adresse": { "strasse": "Boxberger Straße 6/2", "plz": "97980", "ort": "Bad Mergentheim" },
+  "telefon": "01520 5669902",
+  "telefonLink": "+4915205669902",
+  "email": "mergentheim@schnitzelhof.de",
+  "whatsapp": "",
+  "instagram": "https://www.instagram.com/schnitzelhof_mergentheim/",
+  "facebook": "https://www.facebook.com/schnitzelhofmergentheim",
+  "plaetze": { "innen": 100, "nebenzimmer": 60, "biergarten": 140 },
+  "zeiten": [
+    { "tage": "Montag & Dienstag", "zeit": "Ruhetag", "ruhetag": true, "wochentage": [1, 2] },
+    { "tage": "Mittwoch bis Freitag", "zeit": "ab 17:30 Uhr", "wochentage": [3, 4, 5], "von": "17:30", "bis": "21:00" },
+    { "tage": "Samstag", "zeit": "ab 17:00 Uhr", "wochentage": [6], "von": "17:00", "bis": "21:00" },
+    { "tage": "Sonntag", "zeit": "ab 12:00 Uhr", "wochentage": [0], "von": "12:00", "bis": "21:00" }
+  ],
+  "zeitenHinweis": "Küche bis ca. 21:00 Uhr.",
+  "hinweis": { "aktiv": false, "titel": "", "text": "" },
+  "monatsschnitzel": {
+    "aktiv": false,
+    "monat": "",
+    "name": "",
+    "beschreibung": "",
+    "preis": "",
+    "hinweis": "Nur solange der Vorrat reicht."
+  },
+  "sprueche": [
+    "Was ist besser als ein Schnitzel? Zwei Schnitzel!",
+    "Ein Schnitzel kommt selten allein.",
+    "Lieber ein Schnitzel in der Hand als einen Salat auf dem Teller.",
+    "Ein Leben ohne Schnitzel ist möglich, aber sinnlos.",
+    "Doppelt paniert hält besser.",
+    "Iss mehr Schnitzel. Die Welt braucht mehr glückliche Menschen.",
+    "Schnitzel machen glücklich. Punkt.",
+    "Wer Schnitzel teilt, hat die Kontrolle verloren.",
+    "Ein Schnitzel am Tag hält den Kummer fern.",
+    "Das Glück liegt auf dem Teller und ist paniert.",
+    "Schnitzel sind die Antwort. Egal, wie die Frage lautet.",
+    "Mehr Schnitzel. Weniger Probleme.",
+    "Das Leben ist zu kurz, um beim Schnitzel Nein zu sagen.",
+    "Schnitzel statt Sorgenfalten.",
+    "Knusprig außen, glücklich innen.",
+    "Zitrone drüber, Welt in Ordnung.",
+    "Pommes oder Spätzle? Die wahre Gewissensfrage.",
+    "Klopfen, panieren, braten, glücklich sein.",
+    "Frisch paniert ist halb gewonnen.",
+    "Montag und Dienstag ist Schnitzelpause. Ab Mittwoch geht’s wieder los."
+  ]
+}

@@ -1,0 +1,5 @@
+<?php
+// Vorlage fuer admin/config.php - diese Datei kopieren, umbenennen in config.php
+// und einen eigenen Passwort-Hash eintragen (z. B. mit PHP: password_hash('dein-passwort', PASSWORD_DEFAULT)).
+// admin/config.php selbst wird nicht ins Repo aufgenommen (siehe .gitignore).
+return ['password_hash' => 'HIER-PASSWORT-HASH-EINTRAGEN'];

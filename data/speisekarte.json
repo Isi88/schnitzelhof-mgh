@@ -1,0 +1,120 @@
+{
+  "stand": "12/2026",
+  "hinweis": "Alle Preise verstehen sich in Euro, inkl. der gesetzlichen Mehrwertsteuer und Bedienungsgeld. Unsere Allergenkarte finden Sie in einer gesonderten Ausgabe, die auf Wunsch für Sie bereitliegt.",
+  "tabs": [
+    {
+      "id": "schnitzel",
+      "titel": "Schnitzel",
+      "kategorien": [
+        {
+          "titel": "Schnitzel geht immer!",
+          "intro": "Unsere Schnitzel werden frisch paniert mit Panierbröseln aus eigenen Backwaren.",
+          "filter": true,
+          "gerichte": [
+            { "name": "Das klassische Schnitzel", "text": "traditionell mit Zitronenscheibe", "preis": "13,40", "tags": ["klassisch"] },
+            { "name": "Das Jäger Schnitzel", "text": "mit frischen Champignons und Rahmsoße", "preis": "16,60", "tags": ["klassisch"] },
+            { "name": "Der Schnitzelturm", "text": "mit Speck, Zwiebeln und Käse überbacken", "preis": "16,60", "tags": ["kaese", "herzhaft"] },
+            { "name": "Das schwäbische Schnitzel", "text": "mit geschmelzten Zwiebeln", "preis": "14,90", "tags": ["klassisch"] },
+            { "name": "Das Altmünchner Schnitzel", "text": "mit einem Dip aus Meerrettich und süßem Senf", "preis": "14,90", "tags": ["klassisch"] },
+            { "name": "Das Elsässer Schnitzel", "text": "mit Camembert und Preiselbeeren", "preis": "16,60", "tags": ["kaese", "fruchtig"] },
+            { "name": "Das Schnitzel Schranke", "text": "Rot/weiß mit Currypulver", "preis": "13,40", "tags": ["klassisch"] },
+            { "name": "Der Schnitzel Burger", "text": "Schnitzel mit Käse überbacken, Tomate, Gurke, Salat, Ketchup, Majo und geschmelzten Zwiebeln", "preis": "13,90", "tags": ["kaese", "burger"] },
+            { "name": "Das Texas Schnitzel", "text": "mit Baconstreifen, Mais, Cheddar und Barbecue Soße", "preis": "16,60", "tags": ["herzhaft"] },
+            { "name": "Das Italo Schnitzel", "text": "mit einem Ingwer-Mango-Fruchtdip, Rucola und Grana Padano", "preis": "16,60", "tags": ["fruchtig"] },
+            { "name": "Das Mexican Schnitzel", "text": "mit Camembert, Salsa-Dip und Jalapenos", "preis": "16,60", "tags": ["kaese", "herzhaft"] },
+            { "name": "Das Hawaii Schnitzel", "text": "mit Ananas und Käse überbacken, dazu Preiselbeeren", "preis": "15,90", "tags": ["kaese", "fruchtig"] },
+            { "name": "Das Chili Schnitzel", "text": "mit Mozzarella und Sweet-Chilisoße (auf Wunsch scharf)", "preis": "16,60", "tags": ["kaese", "herzhaft", "fruchtig"] },
+            { "name": "Das Schnitzel à la Chefin", "text": "mit Mozzarella und Kürbis-Apfel-Chutney", "preis": "16,60", "tags": ["kaese", "fruchtig"] },
+            { "name": "Das Route 66", "text": "mit Baconstreifen, Zwiebelringen, Käsesoße und Coleslaw", "preis": "16,60", "tags": ["kaese", "herzhaft"] }
+          ],
+          "hinweise": [
+            "Jedes Schnitzel gibt’s auch als kleine Portion (−2,50 €).",
+            "Putenschnitzel statt Schwein? Kein Problem! (+2,30 €)",
+            "Auf Wunsch sind alle Varianten auch vegetarisch erhältlich."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beilagen",
+      "titel": "Beilagen",
+      "kategorien": [
+        {
+          "titel": "Wähle deine Beilage",
+          "gerichte": [
+            { "name": "Pommes", "preis": "5,00" },
+            { "name": "Süßkartoffelpommes", "preis": "6,50" },
+            { "name": "Kartoffelsalat", "preis": "5,00" },
+            { "name": "Spätzle", "text": "wahlweise mit Rahm- oder Bratensoße", "preis": "5,00" },
+            { "name": "Kroketten", "text": "wahlweise mit Rahm- oder Bratensoße", "preis": "5,00" },
+            { "name": "Beilagensalat", "text": "wahlweise mit Honig-Senf Dressing, klarem Kräuterdressing oder Joghurtdressing", "preis": "5,00" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mehr",
+      "titel": "Mehr vom Hof",
+      "kategorien": [
+        {
+          "titel": "Brett & Räuberteller",
+          "gerichte": [
+            { "name": "Schnitzelbrett", "kicker": "ab 2 Personen", "text": "Zwei Schnitzel p. P. nach Laune des Chefs, dazu Pommes, Spätzle und zweierlei Soßen", "preis": "19,90", "zusatz": "pro Person" },
+            { "name": "„Räuberteller“", "kicker": "für den kleinen Hunger", "text": "Kinder unter 8 Jahren kostenlos", "preis": "3,50" }
+          ]
+        },
+        {
+          "titel": "Maultaschen",
+          "intro": "Auch vegetarisch erhältlich.",
+          "gerichte": [
+            { "name": "Maultaschen", "text": "mit Kartoffelsalat und Bratensoße", "preis": "12,20" },
+            { "name": "Maultaschen", "text": "mit Sweet-Chilisoße, Parmesanspänen und Salatgarnitur", "preis": "12,50" },
+            { "name": "Maultaschen", "text": "mit Champignons, Rahmsoße und Kartoffelsalat", "preis": "12,50" },
+            { "name": "Maultaschen", "text": "mit Speck, Zwiebeln, Bratensoße und Kartoffelsalat", "preis": "12,50" }
+          ]
+        },
+        {
+          "titel": "Salat",
+          "gerichte": [
+            {
+              "name": "Großer gemischter Salatteller",
+              "text": "wahlweise mit Honig-Senf Dressing, klarem Kräuterdressing oder Joghurtdressing",
+              "preis": "8,30",
+              "extras": [
+                { "text": "Maultaschen", "preis": "5,10" },
+                { "text": "gebratene Champignons", "preis": "4,30" },
+                { "text": "Schnitzelstreifen", "preis": "5,30" }
+              ],
+              "extrasTitel": "Zusätzlich als Topping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dessert",
+      "titel": "Dessert",
+      "kategorien": [
+        {
+          "titel": "Dessert",
+          "gerichte": [
+            {
+              "name": "Hausgemachte Waffel",
+              "preis": "4,50",
+              "extras": [
+                { "text": "mit einer Kugel Eis (Schoko, Erdbeer oder Vanille)", "preis": "1,00" },
+                { "text": "mit Soße (Schoko, Erdbeer oder Vanille)", "preis": "0,40" },
+                { "text": "mit heißen Kirschen oder Himbeeren", "preis": "1,30" },
+                { "text": "mit Sahne", "preis": "0,30" },
+                { "text": "mit Zimt und Zucker", "preis": "" }
+              ],
+              "extrasTitel": "Dazu"
+            },
+            { "name": "Apfelküchle", "preis": "7,50" },
+            { "name": "Warmes Schokoküchle", "text": "mit Vanillesoße und heißen Himbeeren", "preis": "7,50" }
+          ]
+        }
+      ]
+    }
+  ]
+}
