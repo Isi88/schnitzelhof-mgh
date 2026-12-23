@@ -13,7 +13,7 @@ DirectoryIndex index.html
   <FilesMatch "\.(html|json|webmanifest)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
-  <FilesMatch "\.(woff2|webp|png|css|js)$">
+  <FilesMatch "\.(woff2|webp|png|jpg|jpeg|css|js)$">
     Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
 </IfModule>
